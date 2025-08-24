@@ -1,0 +1,5 @@
+The purpose of this project is to use Simulink blocks to convert incoming analog signals into digital values, transmit them via UART to a port, and then collect the data on a computer using software. The received data is saved as a CSV file and visualized in real time as graphs.
+
+At first, the system is designed for a single signal. Later, it will be extended to handle multiple signals, either simultaneously or with minimal delay, so that they can be digitized, stored, and visualized as if they were sampled at the same time.
+
+To begin, MATLAB must be installed along with the C2000 support package and its required files. Simulink then generates C code through Code Composer Studio and loads it onto the C2000 board. For External Mode, the default cable is sufficient. For UART communication, however, an external USB–TTL converter should be used, connected to the SCI-B channel. In some cases, antivirus software may block data transfer through the port; if this occurs, temporarily disabling the antivirus can resolve the issue.
